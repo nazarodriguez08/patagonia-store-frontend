@@ -1,16 +1,55 @@
-# React + Vite
+# Patagonia Store - Fullstack
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+E-commerce desarrollado como proyecto final.  
+Permite visualizar productos, agregarlos al carrito y simular una tienda online.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Tecnologías utilizadas
 
-## React Compiler
+### Frontend
+- React (Vite)
+- CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Backend
+- Node.js
+- Express
 
-## Expanding the ESLint configuration
+### Base de datos
+- MySQL (en entorno local)
+- Datos mock en producción
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+##  Deploy
+
+- Frontend (Vercel):  https://patagonia-store-frontend.vercel.app/
+
+- Backend (Render): https://patagonia-store-backend.onrender.com 
+  
+
+---
+
+##  Funcionalidades
+
+- Visualización de productos
+- Filtrado por categorías
+- Carrito de compras
+- Consumo de API desde frontend
+
+---
+
+##  Endpoints del backend
+
+- GET `/` → Verifica que el servidor funciona  
+- GET `/api/products` → Devuelve la lista de productos  
+
+---
+
+## Variables de entorno
+
+Frontend:
+
+```env
+VITE_API_URL=https://patagonia-store-backend.onrender.com
+```
